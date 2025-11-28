@@ -1,0 +1,4 @@
+node_modules/
+.env
+dm.db
+server.log

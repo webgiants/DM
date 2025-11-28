@@ -1,0 +1,25 @@
+body {
+  font-family: sans-serif;
+  margin: 20px;
+}
+#auth-forms, #app {
+  margin-top: 20px;
+}
+form {
+  margin-bottom: 20px;
+}
+input {
+  display: block;
+  margin-bottom: 10px;
+}
+#feed {
+  margin-top: 20px;
+}
+.post {
+  border: 1px solid #ccc;
+  padding: 10px;
+  margin-bottom: 10px;
+}
+.post img {
+  max-width: 100%;
+}
